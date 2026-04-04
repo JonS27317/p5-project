@@ -2,7 +2,16 @@ const path = require('path');
 
 module.exports = {
     mode: "development",
-    entry: './src/index.ts',
+    
+    //p5 project entries
+    //entry: './src/simpleParticle/index.ts',
+    entry: './src/ComplexParticle/index.ts',
+
+    //THREE project entries
+    //entry: './src/ProjThree01/index.ts',
+    entry: './src/TubeLSeries/index.ts',
+
+    
     module: {
         rules: [
             {
