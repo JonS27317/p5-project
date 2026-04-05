@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@types/three": "^0.183.1",
+    "meshline": "^3.3.1",
     "p5": "^2.2.3",
     "three": "^0.183.2"
   }
